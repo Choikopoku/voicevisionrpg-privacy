@@ -29,6 +29,7 @@
   <li><strong>端末の番号</strong>: 本アプリを入れたときに作る、ランダムな番号です。あなたの名前や Apple ID とは結びつきません。</li>
   <li><strong>セーブデータ</strong>: ゲームの保存内容。</li>
   <li><strong>利用回数</strong>: 1 日に遊べる回数の上限のために数えます。</li>
+  <li><strong>フィードバック</strong>: ゲームの中で「フィードバック」と話して送った言葉（文字）と、そのときの直前のやりとり（話した言葉と語り、10 回分まで）、ゲームの進み具合。送ったときだけ集めます。</li>
 </ul>
 <p>名前、メールアドレス、電話番号、位置情報、連絡先、写真などは集めません。広告や、ほかのアプリをまたいだ追跡（トラッキング）も行いません。</p>
 <p>キャラクターの名前などで本名や個人的なことを話すと、それも文字として送られます。個人的なことは話さないでください。</p>
@@ -39,14 +40,14 @@
   <li>語りを読み上げる声を作るため</li>
   <li>ゲームを保存し、続きから遊べるようにするため</li>
   <li>1 日の利用回数の上限を守り、サービスの乱用を防ぐため</li>
-  <li>不具合を調べて直すため</li>
+  <li>不具合を調べて直すため（フィードバックを読んで、ゲームを良くするためにも使います）</li>
 </ul>
 
 <h2>3. 送る先（外部のサービス）</h2>
 <table>
   <tr><th>サービス</th><th>送るもの</th><th>目的</th></tr>
   <tr><td>Apple（iOS の音声認識）</td><td>声</td><td>声を文字にする（Apple のプライバシーポリシーに従います）</td></tr>
-  <tr><td>Amazon Web Services（米国）</td><td>話した言葉、ゲームの進み具合、端末の番号、セーブデータ、語りの文</td><td>本アプリのサーバー、保存、読み上げの声（Amazon Polly）</td></tr>
+  <tr><td>Amazon Web Services（米国）</td><td>話した言葉、ゲームの進み具合、端末の番号、セーブデータ、語りの文、フィードバック</td><td>本アプリのサーバー、保存、読み上げの声（Amazon Polly）</td></tr>
   <tr><td>Google（Gemini API）</td><td>話した言葉、ゲームの進み具合</td><td>言葉の意味を読み取り、語りを作る</td></tr>
 </table>
 <p>これら以外の第三者に情報を売ったり、渡したりはしません（法令にもとづく場合を除きます）。</p>
@@ -56,6 +57,7 @@
 <ul>
   <li>セーブデータ: あなたが削除を求めるまで</li>
   <li>利用回数: 3 日で自動的に消えます</li>
+  <li>フィードバック: 180 日で自動的に消えます</li>
   <li>サーバーの処理の記録（ログ）: 30 日で自動的に消えます</li>
 </ul>
 
@@ -63,7 +65,7 @@
 <p>本アプリは、最初の起動のときに、話した言葉を AI（Google のサービス）に送ることを説明し、声で同意をいただいてから始まります。同意しない場合はゲームを始められません。ゲーム中に「プライバシー」と話すと、いつでも説明を聞けます。</p>
 
 <h2>6. データの削除</h2>
-<p>ゲームの中で「データを消して」と話すと、確認のあと、この端末のセーブデータ（すべてのスロット）と、この端末に結びついた記録を消せます。消した後は、端末の番号も新しくなります。利用回数とサーバーの処理の記録は、上の保存期間で自動的に消えます。うまく消せないときは、上の連絡先までご連絡ください。</p>
+<p>ゲームの中で「データを消して」と話すと、確認のあと、この端末のセーブデータ（すべてのスロット）と、この端末に結びついた記録（フィードバックを含みます）を消せます。消した後は、端末の番号も新しくなります。利用回数とサーバーの処理の記録は、上の保存期間で自動的に消えます。うまく消せないときは、上の連絡先までご連絡ください。</p>
 
 <h2>7. 年齢</h2>
 <p>本アプリは 18 歳以上の方を対象としています（Google の Gemini API の利用規約による）。18 歳未満の方は利用できません。</p>
@@ -85,6 +87,7 @@
   <li><strong>Device number</strong>: a random number created when the App is installed. It is not linked to your name or Apple ID.</li>
   <li><strong>Save data</strong>: your saved games.</li>
   <li><strong>Usage counts</strong>: counted to enforce the daily play limit.</li>
+  <li><strong>Feedback</strong>: when you say "feedback" in the game, the message you speak (as text), the turns just before it (what you said and the narration, up to 10 turns), and your game progress. Collected only when you send feedback.</li>
 </ul>
 <p>We do not collect your name, email address, phone number, location, contacts, or photos. We do not show ads or track you across other apps.</p>
 <p>If you say personal things such as your real name (for example, as your character's name), they are sent as text too. Please do not say personal things.</p>
@@ -95,14 +98,14 @@
   <li>To create the voice that reads the narration</li>
   <li>To save your game so you can continue later</li>
   <li>To enforce the daily usage limit and prevent abuse</li>
-  <li>To investigate and fix problems</li>
+  <li>To investigate and fix problems (including reading your feedback to improve the game)</li>
 </ul>
 
 <h2>3. Where it is sent (third-party services)</h2>
 <table>
   <tr><th>Service</th><th>What is sent</th><th>Purpose</th></tr>
   <tr><td>Apple (iOS speech recognition)</td><td>Your voice</td><td>Convert speech to text (subject to Apple's privacy policy)</td></tr>
-  <tr><td>Amazon Web Services (USA)</td><td>What you say, game progress, device number, save data, narration text</td><td>The App's server, storage, and narration voice (Amazon Polly)</td></tr>
+  <tr><td>Amazon Web Services (USA)</td><td>What you say, game progress, device number, save data, narration text, feedback</td><td>The App's server, storage, and narration voice (Amazon Polly)</td></tr>
   <tr><td>Google (Gemini API)</td><td>What you say, game progress</td><td>Understand your words and write the narration</td></tr>
 </table>
 <p>We do not sell or give your information to any other third party, except as required by law.</p>
@@ -112,6 +115,7 @@
 <ul>
   <li>Save data: until you ask us to delete it</li>
   <li>Usage counts: deleted automatically after 3 days</li>
+  <li>Feedback: deleted automatically after 180 days</li>
   <li>Server processing logs: deleted automatically after 30 days</li>
 </ul>
 
@@ -119,7 +123,7 @@
 <p>When you first start the App, it explains that what you say is sent to an AI (a Google service) and asks for your agreement by voice. If you do not agree, the game cannot be started. You can hear the explanation at any time by saying "privacy" during the game.</p>
 
 <h2>6. Deleting your data</h2>
-<p>Say "delete my data" in the game and, after confirming, the save data on this device (all slots) and the records linked to this device are deleted. A new device number is then created. Usage counts and server processing logs are deleted automatically after the retention periods above. If deletion does not work, please contact us at the address above.</p>
+<p>Say "delete my data" in the game and, after confirming, the save data on this device (all slots) and the records linked to this device (including feedback) are deleted. A new device number is then created. Usage counts and server processing logs are deleted automatically after the retention periods above. If deletion does not work, please contact us at the address above.</p>
 
 <h2>7. Age</h2>
 <p>The App is intended for people aged 18 and over (as required by Google's Gemini API Terms of Service). People under 18 may not use the App.</p>
